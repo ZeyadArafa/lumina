@@ -175,7 +175,7 @@ Widget Action → Background Callback → StorageService + HomeWidget.updateWidg
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/ZeyadArafa/lumina.git
 cd quote_app
 
 # Install dependencies
